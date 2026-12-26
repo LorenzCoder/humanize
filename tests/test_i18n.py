@@ -208,6 +208,8 @@ def test_naturaldelta() -> None:
         ("it_IT", 1_200_000, "1,2 milioni"),
         ("it_IT", 1_000_000_000, "1,0 miliardo"),
         ("it_IT", 3_500_000_000, "3,5 miliardi"),
+        ("hu_HU", 10**15, "1,0 billiárd"),
+        ("hu_HU", 10**18, "1,0 trillió"),
         # Turkish uses comma as decimal separator
         ("tr_TR", 1_000_000, "1,0 milyon"),
         ("tr_TR", 1_200_000, "1,2 milyon"),
